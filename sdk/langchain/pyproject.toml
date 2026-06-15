@@ -1,0 +1,23 @@
+[project]
+name = "longmem-langchain"
+version = "0.2.0"
+description = "Use LongMem as a LangChain retriever and memory store"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "11data", email = "hello@longmem.dev" }]
+dependencies = ["longmem"]
+
+[project.optional-dependencies]
+langchain = ["langchain-core>=0.2"]
+
+[project.urls]
+Homepage = "https://longmem.dev"
+Repository = "https://github.com/11data/longmem-sdk"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["longmem_langchain"]

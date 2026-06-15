@@ -1,0 +1,31 @@
+{
+  "name": "@longmem/vercel-ai",
+  "version": "0.2.0",
+  "description": "Long-term memory for the Vercel AI SDK, backed by LongMem.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "test": "node --test test/"
+  },
+  "keywords": ["memory", "vercel", "ai-sdk", "agents", "llm", "rag", "longmem"],
+  "author": "11data <hello@longmem.dev>",
+  "license": "MIT",
+  "homepage": "https://longmem.dev",
+  "repository": { "type": "git", "url": "https://github.com/11data/longmem-sdk", "directory": "sdk/vercel-ai" },
+  "engines": { "node": ">=18" },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}

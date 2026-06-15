@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longmem"
+version = "0.2.0"
+description = "Privacy-first memory API for AI agents — zero-dependency Python client."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "11data", email = "hello@longmem.dev" }]
+keywords = ["memory", "vector", "embeddings", "agents", "llm", "rag"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []  # zero runtime dependencies — stdlib only
+
+[project.urls]
+Homepage = "https://longmem.dev"
+Documentation = "https://longmem.dev/docs.html"
+Source = "https://github.com/11data/longmem-sdk"
+
+[tool.setuptools]
+packages = ["longmem"]
